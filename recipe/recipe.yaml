@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: python-engineio
-  version: "4.15.1"
+  version: "4.15.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/${{ name }}/python_engineio-${{ version }}.tar.gz
-  sha256: 1a412e798a90c64fabe7b20798939ae6d4a03f34da8a33d5a21a25a8bbbc3612
+  sha256: e0e3e5229cc0caa586a97099c30ee9a547458b4ebae4635f72a6e171c82ab491
 
 build:
   number: 0
